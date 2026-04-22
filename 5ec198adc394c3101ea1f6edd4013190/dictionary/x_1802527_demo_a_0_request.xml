@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="5ac198adc394c3101ea1f6edd40131b2" extends="sn_creatorstudio_task" label="demo app CI/CD Request" max_length="40" name="x_1802527_demo_a_0_request" type="collection"/>
+</database>
